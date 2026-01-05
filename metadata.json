@@ -1,0 +1,8 @@
+
+{
+  "name": "AetherForge: Premium Prop Gallery",
+  "description": "AetherForge is the premier community for elite anime and gaming prop artisans to showcase their legendary creations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
